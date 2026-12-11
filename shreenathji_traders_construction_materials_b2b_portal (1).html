@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreenathji Traders | Construction Materials & Hardware Supplier</title>
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0F254B',
+              dark: '#091730',
+              light: '#1A3A70'
+            },
+            brandOrange: {
+              DEFAULT: '#F26522',
+              hover: '#D95314',
+              light: '#FFF3ED'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Subtle industrial grid background pattern */
+    .bg-industrial-grid {
+      background-image: radial-gradient(rgba(15, 37, 75, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .bg-navy-grid {
+      background-image: linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    /* Custom scrollbar for quote drawer */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brandOrange selection:text-white">
+
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-navy-dark text-slate-200 text-xs py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5 font-semibold text-brandOrange">
+          <i data-lucide="truck" class="w-3.5 h-3.5"></i>
+          READY STOCK • FAST SUPPLY ACROSS GUJARAT
+        </span>
+        <span class="hidden md:inline text-slate-400">|</span>
+        <span class="hidden md:inline text-slate-300">Ahmedabad • Vadodara • Hansalpur G.I.D.C</span>
+      </div>
+      <div class="flex items-center gap-4 font-medium">
+        <a href="tel:+918141212444" class="hover:text-brandOrange transition flex items-center gap-1">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-brandOrange"></i> +91 8141212444
+        </a>
+        <span class="text-slate-600">|</span>
+        <a href="tel:+918141212416" class="hover:text-brandOrange transition flex items-center gap-1">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-brandOrange"></i> +91 8141212416
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER & NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <!-- Uploaded Brand Emblem (unnamed.jpg) with Crisp Framing -->
+          <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white flex items-center justify-center shadow-md group-hover:shadow-lg transition shrink-0 relative overflow-hidden border-2 border-brandOrange/80 p-1">
+            <img
+              src="unnamed.jpg"
+              alt="Shreenathji Traders Logo"
+              class="w-full h-full object-cover object-top rounded-lg"
+              onerror="this.onerror=null; this.src='https://placehold.co/120x120/0F254B/FFFFFF?text=ST';"
+            />
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-navy leading-none">
+                SHREENATHJI
+              </span>
+            </div>
+            <div class="flex items-center gap-2 mt-0.5">
+              <span class="font-display font-bold text-xs sm:text-sm tracking-widest text-brandOrange uppercase">
+                TRADERS
+              </span>
+              <span class="hidden sm:inline-block h-1 w-1 rounded-full bg-slate-300"></span>
+              <span class="hidden sm:inline-block text-[10px] font-bold tracking-wider text-slate-500 uppercase">
+                Building a Stronger Tomorrow
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-700">
+          <a href="#home" class="hover:text-brandOrange transition">Home</a>
+          <a href="#products" class="hover:text-brandOrange transition">Products</a>
+          <a href="#why-us" class="hover:text-brandOrange transition">Why Us</a>
+          <a href="#locations" class="hover:text-brandOrange transition">Locations</a>
+          <a href="#quote-section" class="hover:text-brandOrange transition">Contact / Get Quote</a>
+        </nav>
+
+        <!-- Action Buttons (Quote Counter + WhatsApp CTA) -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <!-- Floating Quote Cart Trigger -->
+          <button onclick="toggleQuoteDrawer()" class="relative inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy font-semibold text-sm transition border border-slate-200" aria-label="View Quote List">
+            <i data-lucide="clipboard-list" class="w-4 h-4 text-brandOrange"></i>
+            <span class="hidden sm:inline">Quote List</span>
+            <span id="header-quote-count" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-bold bg-navy text-white rounded-full">0</span>
+          </button>
+
+          <!-- WhatsApp / Quick Call CTA -->
+          <a href="https://wa.me/918141212444?text=Hello%20Shreenathji%20Traders%2C%20I%20would%20like%20to%20inquire%20about%20construction%20materials." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brandOrange hover:bg-brandOrange-hover text-white font-semibold text-sm shadow-md shadow-brandOrange/20 transition">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span class="hidden md:inline">WhatsApp Inquiry</span>
+            <span class="md:hidden">Inquire</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-navy hover:bg-slate-100 transition" aria-label="Open Menu">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-xl">
+      <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-50 hover:text-brandOrange">Home</a>
+      <a href="#products" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-50 hover:text-brandOrange">Our Products</a>
+      <a href="#why-us" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-50 hover:text-brandOrange">Why Choose Us</a>
+      <a href="#locations" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-50 hover:text-brandOrange">Locations & Manufacturing</a>
+      <a href="#quote-section" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-50 hover:text-brandOrange">Contact / Get Bulk Quote</a>
+      <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+        <a href="tel:+918141212444" class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-navy text-white font-semibold text-sm">
+          <i data-lucide="phone-call" class="w-4 h-4 text-brandOrange"></i> Call: +91 8141212444
+        </a>
+        <a href="tel:+918141212416" class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-slate-100 text-navy font-semibold text-sm">
+          <i data-lucide="phone" class="w-4 h-4 text-brandOrange"></i> Call: +91 8141212416
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="relative bg-navy bg-navy-grid text-white overflow-hidden">
+    <!-- Decorative Diagonal Industrial Accent -->
+    <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-brandOrange/15 to-transparent pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-brandOrange/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 lg:pt-20 lg:pb-24 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+        
+        <!-- Left Hero Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-sm text-xs sm:text-sm font-bold tracking-wide text-brandOrange uppercase">
+            <span class="w-2 h-2 rounded-full bg-brandOrange animate-pulse"></span>
+            Building a Stronger Tomorrow
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[54px] leading-[1.12] tracking-tight text-white">
+            Your Trusted Partner for <span class="text-brandOrange">Construction Materials</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+            <strong class="text-white font-semibold">All Construction Materials Under One Roof</strong> — Ready Stock &amp; Fast Supply across Gujarat. Direct supply of MS Wire, GI Wire, Nails, Fiber Mesh, Coir Rope, and Concrete Cover Blocks for builders, contractors, and infrastructure projects.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="#quote-section" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-base shadow-lg shadow-brandOrange/30 transition transform hover:-translate-y-0.5">
+              <i data-lucide="file-text" class="w-5 h-5"></i>
+              Request Bulk Quote
+            </a>
+            <a href="#products" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-white/20 font-bold text-base backdrop-blur-sm transition">
+              <i data-lucide="layers" class="w-5 h-5 text-brandOrange"></i>
+              Explore Catalog
+            </a>
+          </div>
+
+          <!-- Direct Quick-Dial Strip -->
+          <div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-300">
+            <span class="text-slate-400 font-medium">Direct Dispatch Desk:</span>
+            <a href="tel:+918141212444" class="font-bold text-white hover:text-brandOrange transition flex items-center gap-1.5">
+              <i data-lucide="phone-call" class="w-4 h-4 text-brandOrange"></i> 8141212444
+            </a>
+            <a href="tel:+918141212416" class="font-bold text-white hover:text-brandOrange transition flex items-center gap-1.5">
+              <i data-lucide="phone-call" class="w-4 h-4 text-brandOrange"></i> 8141212416
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Highlights Card (Catalog Style) -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/5 border border-white/15 rounded-2xl p-6 sm:p-8 backdrop-blur-md shadow-2xl relative">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-brandOrange">B2B Wholesale Supply</span>
+                <h2 class="font-display font-bold text-xl text-white mt-0.5">Core Product Lines</h2>
+              </div>
+              <span class="px-3 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-bold">
+                IN STOCK
+              </span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-sm">
+              <div class="p-3.5 rounded-xl bg-navy-dark/70 border border-white/10 flex items-start gap-3">
+                <div class="p-2 rounded-lg bg-brandOrange/20 text-brandOrange shrink-0">
+                  <i data-lucide="disc" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-white">MS &amp; GI Wire</div>
+                  <div class="text-xs text-slate-400 mt-0.5">16, 18, 20 SWG</div>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-navy-dark/70 border border-white/10 flex items-start gap-3">
+                <div class="p-2 rounded-lg bg-brandOrange/20 text-brandOrange shrink-0">
+                  <i data-lucide="hammer" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-white">Wire Nails</div>
+                  <div class="text-xs text-slate-400 mt-0.5">1.5" to 4" All Sizes</div>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-navy-dark/70 border border-white/10 flex items-start gap-3">
+                <div class="p-2 rounded-lg bg-brandOrange/20 text-brandOrange shrink-0">
+                  <i data-lucide="grid" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-white">Fiber Mesh</div>
+                  <div class="text-xs text-slate-400 mt-0.5">80 &amp; 145 GSM Rolls</div>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-navy-dark/70 border border-white/10 flex items-start gap-3">
+                <div class="p-2 rounded-lg bg-brandOrange/20 text-brandOrange shrink-0">
+                  <i data-lucide="box" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-white">Cover Blocks</div>
+                  <div class="text-xs text-slate-400 mt-0.5">20 MM to 75 MM</div>
+                </div>
+              </div>
+
+              <div class="col-span-2 p-3.5 rounded-xl bg-navy-dark/70 border border-white/10 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="p-2 rounded-lg bg-brandOrange/20 text-brandOrange shrink-0">
+                    <i data-lucide="package" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <div class="font-bold text-white">Coir Rope (10 KG Bundles)</div>
+                    <div class="text-xs text-slate-400">Heavy-duty scaffolding &amp; shuttering grade</div>
+                  </div>
+                </div>
+                <a href="#products" class="text-xs font-bold text-brandOrange hover:underline shrink-0">Select &rarr;</a>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+              <span class="flex items-center gap-1.5"><i data-lucide="factory" class="w-4 h-4 text-brandOrange"></i> Own Manufacturing Unit</span>
+              <span class="flex items-center gap-1.5"><i data-lucide="warehouse" class="w-4 h-4 text-brandOrange"></i> 2 Major Godowns</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 KEY VALUE BADGES (Matching Catalog Strip) -->
+      <div id="why-us" class="mt-14 pt-10 border-t border-white/15">
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          
+          <div class="bg-white rounded-xl p-4 text-navy shadow-lg flex items-center gap-3.5 border-b-4 border-brandOrange">
+            <div class="w-11 h-11 rounded-lg bg-navy/5 text-navy flex items-center justify-center shrink-0">
+              <i data-lucide="gem" class="w-6 h-6 text-brandOrange"></i>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-sm leading-tight uppercase">Quality Material</div>
+              <div class="text-xs text-slate-500 mt-0.5">Tested industrial grade</div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl p-4 text-navy shadow-lg flex items-center gap-3.5 border-b-4 border-brandOrange">
+            <div class="w-11 h-11 rounded-lg bg-navy/5 text-navy flex items-center justify-center shrink-0">
+              <i data-lucide="settings" class="w-6 h-6 text-brandOrange"></i>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-sm leading-tight uppercase">Wide Range</div>
+              <div class="text-xs text-slate-500 mt-0.5">All sizes &amp; gauges</div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl p-4 text-navy shadow-lg flex items-center gap-3.5 border-b-4 border-brandOrange">
+            <div class="w-11 h-11 rounded-lg bg-navy/5 text-navy flex items-center justify-center shrink-0">
+              <i data-lucide="truck" class="w-6 h-6 text-brandOrange"></i>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-sm leading-tight uppercase">Ready Supply</div>
+              <div class="text-xs text-slate-500 mt-0.5">Same-day dispatch</div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl p-4 text-navy shadow-lg flex items-center gap-3.5 border-b-4 border-brandOrange">
+            <div class="w-11 h-11 rounded-lg bg-navy/5 text-navy flex items-center justify-center shrink-0">
+              <i data-lucide="users" class="w-6 h-6 text-brandOrange"></i>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-sm leading-tight uppercase">Reliable Service</div>
+              <div class="text-xs text-slate-500 mt-0.5">Dedicated B2B support</div>
+            </div>
+          </div>
+
+          <div class="col-span-2 sm:col-span-1 bg-white rounded-xl p-4 text-navy shadow-lg flex items-center gap-3.5 border-b-4 border-brandOrange">
+            <div class="w-11 h-11 rounded-lg bg-navy/5 text-navy flex items-center justify-center shrink-0">
+              <i data-lucide="handshake" class="w-6 h-6 text-brandOrange"></i>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-sm leading-tight uppercase">Long Term Partnership</div>
+              <div class="text-xs text-slate-500 mt-0.5">Trusted by builders</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE PRODUCT CATALOG SECTION -->
+  <section id="products" class="py-16 lg:py-24 bg-industrial-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header Banner -->
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-navy text-white text-xs font-extrabold tracking-widest uppercase mb-3">
+          <span class="w-2 h-2 rounded-full bg-brandOrange"></span>
+          Complete Product Catalog
+        </div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy uppercase tracking-tight">
+          Our Products
+        </h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          Select exact gauges, dimensions, or GSM variants below and click <span class="font-semibold text-brandOrange">"+ Add to Quote"</span> to build your bulk inquiry list in seconds.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10" id="category-tabs">
+        <button onclick="filterProducts('all')" data-category="all" class="filter-tab active px-5 py-2.5 rounded-xl font-bold text-sm transition bg-navy text-white shadow-md">
+          All Products
+        </button>
+        <button onclick="filterProducts('wires')" data-category="wires" class="filter-tab px-5 py-2.5 rounded-xl font-bold text-sm transition bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+          MS &amp; GI Wires
+        </button>
+        <button onclick="filterProducts('nails')" data-category="nails" class="filter-tab px-5 py-2.5 rounded-xl font-bold text-sm transition bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+          Nails (All Sizes)
+        </button>
+        <button onclick="filterProducts('fibermesh')" data-category="fibermesh" class="filter-tab px-5 py-2.5 rounded-xl font-bold text-sm transition bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+          Fiber Mesh
+        </button>
+        <button onclick="filterProducts('accessories')" data-category="accessories" class="filter-tab px-5 py-2.5 rounded-xl font-bold text-sm transition bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">
+          Coir Rope &amp; Cover Blocks
+        </button>
+      </div>
+
+      <!-- Product Grid Container (Populated cleanly with rich interactive cards) -->
+      <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Cards rendered via JavaScript for full interactivity -->
+      </div>
+
+      <!-- Bottom Quick Quote Bar inside Catalog -->
+      <div class="mt-12 bg-navy rounded-2xl p-6 sm:p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl border border-navy-light">
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 rounded-2xl bg-brandOrange flex items-center justify-center shrink-0 shadow-lg">
+            <i data-lucide="clipboard-check" class="w-7 h-7 text-white"></i>
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-xl">Ready to Order or Need Custom Bulk Pricing?</h3>
+            <p class="text-slate-300 text-sm mt-1">
+              You currently have <span id="banner-quote-count" class="font-bold text-brandOrange underline">0 items</span> in your inquiry list. Send directly to our dispatch team on WhatsApp.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 w-full md:w-auto justify-end">
+          <button onclick="toggleQuoteDrawer()" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition border border-white/15">
+            Review Selected Items
+          </button>
+          <a href="#quote-section" class="px-6 py-3 rounded-xl bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm shadow-lg transition">
+            Proceed to Bulk Quote &rarr;
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LOCATIONS & INFRASTRUCTURE SECTION -->
+  <section id="locations" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-brandOrange font-extrabold text-xs uppercase tracking-widest">Strategic Gujarat Presence</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy mt-2">
+          Our Network &amp; Manufacturing
+        </h2>
+        <p class="text-slate-600 mt-3 text-base">
+          Backed by our in-house manufacturing unit at Hansalpur G.I.D.C and high-capacity storage godowns in Ahmedabad and Vadodara for uninterrupted site deliveries.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- Card 1: Ahmedabad Godown -->
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-navy text-white flex flex-col justify-between group hover:border-brandOrange transition">
+          <div>
+            <div class="bg-brandOrange px-5 py-3 flex items-center justify-between">
+              <span class="font-display font-extrabold text-sm tracking-wider uppercase text-white">Ahmedabad Godown</span>
+              <i data-lucide="warehouse" class="w-5 h-5 text-white"></i>
+            </div>
+            <!-- Warehouse Visual Header -->
+            <div class="h-44 bg-navy-dark relative overflow-hidden flex items-center justify-center border-b border-white/10">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/40 to-transparent z-10"></div>
+              <!-- Architectural Warehouse Graphic -->
+              <svg class="w-full h-full object-cover opacity-35 group-hover:scale-105 transition duration-500" viewBox="0 0 400 180" fill="none">
+                <rect width="400" height="180" fill="#091730"/>
+                <path d="M20 150V60L200 20L380 60V150H20Z" stroke="#F26522" stroke-width="2"/>
+                <line x1="80" y1="47" x2="80" y2="150" stroke="white" stroke-opacity="0.3"/>
+                <line x1="140" y1="34" x2="140" y2="150" stroke="white" stroke-opacity="0.3"/>
+                <line x1="200" y1="20" x2="200" y2="150" stroke="white" stroke-opacity="0.3"/>
+                <line x1="260" y1="34" x2="260" y2="150" stroke="white" stroke-opacity="0.3"/>
+                <line x1="320" y1="47" x2="320" y2="150" stroke="white" stroke-opacity="0.3"/>
+                <circle cx="110" cy="125" r="18" stroke="#F26522" stroke-width="3"/>
+                <circle cx="155" cy="125" r="18" stroke="#F26522" stroke-width="3"/>
+                <circle cx="245" cy="125" r="18" stroke="#F26522" stroke-width="3"/>
+                <circle cx="290" cy="125" r="18" stroke="#F26522" stroke-width="3"/>
+              </svg>
+              <div class="relative z-20 text-center px-4">
+                <span class="inline-block px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-xs font-bold uppercase tracking-wider text-white border border-white/20">
+                  Central Distribution Hub
+                </span>
+              </div>
+            </div>
+            <div class="p-6">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-brandOrange/20 text-brandOrange flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg text-white">Ghuma, Ahmedabad</h3>
+                  <p class="text-slate-300 text-sm leading-relaxed mt-1.5">
+                    103, Shangrila Village,<br/>
+                    Nr. Krishna Shalby Hospital,<br/>
+                    Ghuma, Ahmedabad, Gujarat
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2">
+            <a href="https://maps.google.com/?q=103+Shangrila+Village+Nr+Krishna+Shalby+Hospital+Ghuma+Ahmedabad" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-white/10 hover:bg-brandOrange text-white font-semibold text-sm transition">
+              <i data-lucide="navigation" class="w-4 h-4"></i> Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Vadodara Godown -->
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-navy text-white flex flex-col justify-between group hover:border-brandOrange transition">
+          <div>
+            <div class="bg-brandOrange px-5 py-3 flex items-center justify-between">
+              <span class="font-display font-extrabold text-sm tracking-wider uppercase text-white">Vadodara Godown</span>
+              <i data-lucide="warehouse" class="w-5 h-5 text-white"></i>
+            </div>
+            <div class="h-44 bg-navy-dark relative overflow-hidden flex items-center justify-center border-b border-white/10">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/40 to-transparent z-10"></div>
+              <svg class="w-full h-full object-cover opacity-35 group-hover:scale-105 transition duration-500" viewBox="0 0 400 180" fill="none">
+                <rect width="400" height="180" fill="#091730"/>
+                <rect x="30" y="40" width="340" height="110" stroke="#F26522" stroke-width="2"/>
+                <line x1="30" y1="80" x2="370" y2="80" stroke="white" stroke-opacity="0.25"/>
+                <line x1="30" y1="115" x2="370" y2="115" stroke="white" stroke-opacity="0.25"/>
+                <rect x="60" y="90" width="55" height="55" rx="4" stroke="#F26522" stroke-width="2.5"/>
+                <rect x="135" y="90" width="55" height="55" rx="4" stroke="#F26522" stroke-width="2.5"/>
+                <rect x="210" y="90" width="55" height="55" rx="4" stroke="#F26522" stroke-width="2.5"/>
+                <rect x="285" y="90" width="55" height="55" rx="4" stroke="#F26522" stroke-width="2.5"/>
+              </svg>
+              <div class="relative z-20 text-center px-4">
+                <span class="inline-block px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-xs font-bold uppercase tracking-wider text-white border border-white/20">
+                  South &amp; Central Gujarat Hub
+                </span>
+              </div>
+            </div>
+            <div class="p-6">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-brandOrange/20 text-brandOrange flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg text-white">Somatalav Dabhoi Road, Vadodara</h3>
+                  <p class="text-slate-300 text-sm leading-relaxed mt-1.5">
+                    25, Jay Ambe Estate,<br/>
+                    Somatalav Dabhoi Road,<br/>
+                    Vadodara, Gujarat 390004
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2">
+            <a href="https://maps.google.com/?q=25+Jay+Ambe+Estate+Somatalav+Dabhoi+Road+Vadodara+390004" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-white/10 hover:bg-brandOrange text-white font-semibold text-sm transition">
+              <i data-lucide="navigation" class="w-4 h-4"></i> Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: Manufacturing Unit -->
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-navy text-white flex flex-col justify-between group hover:border-brandOrange transition">
+          <div>
+            <div class="bg-brandOrange px-5 py-3 flex items-center justify-between">
+              <span class="font-display font-extrabold text-sm tracking-wider uppercase text-white">Manufacturing Unit</span>
+              <i data-lucide="factory" class="w-5 h-5 text-white"></i>
+            </div>
+            <div class="h-44 bg-navy-dark relative overflow-hidden flex items-center justify-center border-b border-white/10">
+              <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/40 to-transparent z-10"></div>
+              <svg class="w-full h-full object-cover opacity-35 group-hover:scale-105 transition duration-500" viewBox="0 0 400 180" fill="none">
+                <rect width="400" height="180" fill="#091730"/>
+                <path d="M30 150V80L110 50V80L190 50V80L270 50V150H30Z" stroke="#F26522" stroke-width="2.5"/>
+                <rect x="300" y="30" width="24" height="120" stroke="#F26522" stroke-width="2"/>
+                <rect x="336" y="45" width="24" height="105" stroke="white" stroke-opacity="0.4" stroke-width="2"/>
+                <circle cx="150" cy="115" r="22" stroke="white" stroke-opacity="0.5" stroke-width="3"/>
+                <circle cx="150" cy="115" r="10" stroke="#F26522" stroke-width="2"/>
+              </svg>
+              <div class="relative z-20 text-center px-4">
+                <span class="inline-block px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-xs font-bold uppercase tracking-wider text-white border border-white/20">
+                  Industrial Production Plant
+                </span>
+              </div>
+            </div>
+            <div class="p-6">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-brandOrange/20 text-brandOrange flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-base text-brandOrange uppercase tracking-wide">
+                    Shiv Industries &amp; Laxmi Industries &amp; Sumi Industries
+                  </h3>
+                  <p class="text-slate-300 text-sm leading-relaxed mt-1.5">
+                    197, G.I.D.C, Hansalpur,<br/>
+                    Hansalpur, Ahmedabad 382150,<br/>
+                    Gujarat
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2">
+            <a href="https://maps.google.com/?q=197+GIDC+Hansalpur+Ahmedabad+382150" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-white/10 hover:bg-brandOrange text-white font-semibold text-sm transition">
+              <i data-lucide="navigation" class="w-4 h-4"></i> Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BULK QUOTE & DIRECT INQUIRY SECTION -->
+  <section id="quote-section" class="py-16 lg:py-24 bg-slate-100 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- Left Info & Direct Call Box -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-brandOrange font-extrabold text-xs uppercase tracking-widest">Fast B2B Quotation</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy mt-2">
+              Request a Bulk Quote
+            </h2>
+            <p class="text-slate-600 mt-3 text-base leading-relaxed">
+              Submit your site requirement or send your selected material list directly to our sales desk via WhatsApp for immediate wholesale rates and transport schedules.
+            </p>
+          </div>
+
+          <!-- Direct Call Cards -->
+          <div class="bg-navy rounded-2xl p-6 text-white shadow-xl space-y-5 border-b-4 border-brandOrange">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-brandOrange flex items-center justify-center shrink-0">
+                <i data-lucide="phone-call" class="w-5 h-5 text-white"></i>
+              </div>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-brandOrange">24/7 Order &amp; Dispatch Lines</div>
+                <div class="font-display font-bold text-lg">Direct Sales Helpline</div>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-3">
+              <a href="tel:+918141212444" class="flex items-center justify-between p-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 transition">
+                <div class="flex items-center gap-3">
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                  <span class="font-display font-extrabold text-lg tracking-wide">+91 8141212444</span>
+                </div>
+                <span class="text-xs font-bold text-brandOrange uppercase">Call Now &rarr;</span>
+              </a>
+
+              <a href="tel:+918141212416" class="flex items-center justify-between p-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 transition">
+                <div class="flex items-center gap-3">
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                  <span class="font-display font-extrabold text-lg tracking-wide">+91 8141212416</span>
+                </div>
+                <span class="text-xs font-bold text-brandOrange uppercase">Call Now &rarr;</span>
+              </a>
+            </div>
+
+            <div class="pt-2 border-t border-white/10 flex items-center gap-3 text-xs text-slate-300">
+              <i data-lucide="truck" class="w-5 h-5 text-brandOrange shrink-0"></i>
+              <span>Bulk truckloads &amp; part-load deliveries dispatched daily from Ahmedabad &amp; Vadodara godowns.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Quote Builder Form -->
+        <div class="lg:col-span-7">
+          <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-slate-200">
+            <form id="bulk-quote-form" onsubmit="handleFormSubmit(event)" class="space-y-5">
+              
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="buyer-name" class="block text-sm font-bold text-navy mb-1.5">Your Full Name *</label>
+                  <input type="text" id="buyer-name" required placeholder="e.g., Rajesh Patel" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brandOrange focus:ring-2 focus:ring-brandOrange/20 outline-none text-sm transition" />
+                </div>
+                <div>
+                  <label for="company-name" class="block text-sm font-bold text-navy mb-1.5">Company / Construction Site Name</label>
+                  <input type="text" id="company-name" placeholder="e.g., Shree Infra Developers" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brandOrange focus:ring-2 focus:ring-brandOrange/20 outline-none text-sm transition" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="buyer-phone" class="block text-sm font-bold text-navy mb-1.5">Phone / WhatsApp Number *</label>
+                  <input type="tel" id="buyer-phone" required placeholder="e.g., +91 98250 XXXXX" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brandOrange focus:ring-2 focus:ring-brandOrange/20 outline-none text-sm transition" />
+                </div>
+                <div>
+                  <label for="delivery-location" class="block text-sm font-bold text-navy mb-1.5">Delivery Location *</label>
+                  <select id="delivery-location" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brandOrange focus:ring-2 focus:ring-brandOrange/20 outline-none text-sm bg-white transition">
+                    <option value="Ahmedabad">Ahmedabad (Local / Godown Pickup)</option>
+                    <option value="Vadodara">Vadodara (Local / Godown Pickup)</option>
+                    <option value="Gandhinagar / Sanand / Hansalpur">Gandhinagar / Sanand / Hansalpur</option>
+                    <option value="Surat / Bharuch / Ankleshwar">Surat / Bharuch / Ankleshwar</option>
+                    <option value="Rajkot / Saurashtra">Rajkot / Saurashtra</option>
+                    <option value="Other Gujarat Location">Other Gujarat Location</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Selected Quote Items Box -->
+              <div>
+                <div class="flex items-center justify-between mb-1.5">
+                  <label for="selected-materials" class="block text-sm font-bold text-navy">
+                    Selected Products &amp; Quantities
+                  </label>
+                  <a href="#products" class="text-xs font-bold text-brandOrange hover:underline">+ Add from Catalog</a>
+                </div>
+                <textarea id="selected-materials" rows="4" placeholder="Select items from the catalog above or type your requirement here (e.g., 18 SWG MS Wire - 2 Tons, 145 GSM Fiber Mesh 1 Meter - 50 Rolls, 25 MM Cover Block - 100 Bags)..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brandOrange focus:ring-2 focus:ring-brandOrange/20 outline-none text-sm transition font-medium text-slate-700"></textarea>
+                <p class="text-xs text-slate-500 mt-1">Items added via "+ Add to Quote" automatically populate above.</p>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <button type="button" onclick="sendWhatsAppInquiry()" class="flex-1 inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold text-base shadow-lg shadow-emerald-500/20 transition">
+                  <i data-lucide="message-circle" class="w-5 h-5"></i>
+                  Send Inquiry via WhatsApp
+                </button>
+                <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-base transition">
+                  <i data-lucide="send" class="w-4 h-4 text-brandOrange"></i>
+                  Submit Request
+                </button>
+              </div>
+
+            </form>
+
+            <!-- Confirmation Message Box (Hidden by default, replaces alert()) -->
+            <div id="form-feedback" class="hidden mt-5 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5"></i>
+              <div>
+                <div class="font-bold">Inquiry Prepared Successfully!</div>
+                <p id="form-feedback-text" class="mt-0.5 text-emerald-800"></p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFESSIONAL FOOTER -->
+  <footer class="bg-navy-dark text-slate-300 border-t-4 border-brandOrange">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        
+        <!-- Brand Column -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3.5">
+            <div class="w-14 h-14 rounded-xl bg-white p-1 shadow-lg border-2 border-brandOrange shrink-0 overflow-hidden">
+              <img
+                src="unnamed.jpg"
+                alt="Shreenathji Traders Emblem"
+                class="w-full h-full object-cover object-top rounded-lg"
+                onerror="this.onerror=null; this.src='https://placehold.co/120x120/0F254B/FFFFFF?text=ST';"
+              />
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-2xl text-white tracking-tight leading-none">SHREENATHJI</div>
+              <div class="font-display font-bold text-sm text-brandOrange tracking-widest uppercase mt-0.5">TRADERS</div>
+              <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mt-0.5">Building a Stronger Tomorrow</div>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Your trusted B2B wholesale partner for MS Binding Wire, GI Wire, Wire Nails, Fiber Mesh, Coir Rope, and Concrete Cover Blocks across Gujarat.
+          </p>
+          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/5 border border-white/10 text-xs font-extrabold text-white tracking-wide">
+            <i data-lucide="truck" class="w-4 h-4 text-brandOrange"></i>
+            READY STOCK • FAST SUPPLY
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-display font-bold text-white uppercase tracking-wider text-sm mb-4">Quick Navigation</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-brandOrange transition">Home</a></li>
+            <li><a href="#products" class="hover:text-brandOrange transition">Complete Product Catalog</a></li>
+            <li><a href="#why-us" class="hover:text-brandOrange transition">Why Choose Shreenathji Traders</a></li>
+            <li><a href="#locations" class="hover:text-brandOrange transition">Godowns &amp; Manufacturing Unit</a></li>
+            <li><a href="#quote-section" class="hover:text-brandOrange transition">Request Bulk Quote</a></li>
+          </ul>
+        </div>
+
+        <!-- Godown Addresses -->
+        <div>
+          <h4 class="font-display font-bold text-white uppercase tracking-wider text-sm mb-4">Godowns &amp; Plant</h4>
+          <ul class="space-y-3 text-xs text-slate-400 leading-relaxed">
+            <li>
+              <strong class="text-white block">Ahmedabad Godown:</strong>
+              103, Shangrila Village, Nr. Krishna Shalby Hospital, Ghuma, Ahmedabad
+            </li>
+            <li>
+              <strong class="text-white block">Vadodara Godown:</strong>
+              25, Jay Ambe Estate, Somatalav Dabhoi Road, Vadodara, Gujarat 390004
+            </li>
+            <li>
+              <strong class="text-white block">Manufacturing Unit:</strong>
+              Shiv Industries &amp; Laxmi Industries &amp; Sumi Industries, 197, G.I.D.C, Hansalpur, Ahmedabad 382150
+            </li>
+          </ul>
+        </div>
+
+        <!-- Direct Contact -->
+        <div>
+          <h4 class="font-display font-bold text-white uppercase tracking-wider text-sm mb-4">Sales &amp; Dispatch Desk</h4>
+          <div class="space-y-3">
+            <a href="tel:+918141212444" class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 transition">
+              <div class="w-9 h-9 rounded-lg bg-brandOrange text-white flex items-center justify-center shrink-0">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <div class="text-[11px] text-slate-400 uppercase font-semibold">Primary Inquiry Line</div>
+                <div class="font-display font-extrabold text-base text-white">8141212444</div>
+              </div>
+            </a>
+
+            <a href="tel:+918141212416" class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 transition">
+              <div class="w-9 h-9 rounded-lg bg-brandOrange text-white flex items-center justify-center shrink-0">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <div class="text-[11px] text-slate-400 uppercase font-semibold">Secondary Dispatch Line</div>
+                <div class="font-display font-extrabold text-base text-white">8141212416</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+        <p>&copy; <span id="current-year">2026</span> Shreenathji Traders. All Rights Reserved.</p>
+        <p class="font-semibold text-slate-300">All Construction Materials Under One Roof</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OVER QUOTE BUILDER DRAWER -->
+  <div id="quote-drawer-backdrop" onclick="toggleQuoteDrawer()" class="fixed inset-0 bg-navy-dark/60 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+  <aside id="quote-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="p-5 bg-navy text-white flex items-center justify-between border-b border-white/10">
+      <div class="flex items-center gap-2.5">
+        <i data-lucide="clipboard-list" class="w-5 h-5 text-brandOrange"></i>
+        <h3 class="font-display font-bold text-lg">Your Bulk Quote List</h3>
+      </div>
+      <button onclick="toggleQuoteDrawer()" class="p-1.5 rounded-lg hover:bg-white/10 text-slate-300 hover:text-white transition" aria-label="Close Drawer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <div id="drawer-items-container" class="flex-1 overflow-y-auto p-5 space-y-3">
+      <!-- Quote items dynamically rendered here -->
+    </div>
+
+    <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-3">
+      <div class="flex justify-between items-center text-sm">
+        <span class="text-slate-600 font-medium">Total Line Items:</span>
+        <span id="drawer-total-count" class="font-extrabold text-navy">0</span>
+      </div>
+      <button onclick="sendWhatsAppFromDrawer()" class="w-full py-3.5 px-5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold text-sm shadow-md flex items-center justify-center gap-2 transition">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        Send List via WhatsApp
+      </button>
+      <button onclick="proceedToQuoteForm()" class="w-full py-3 px-5 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-sm transition">
+        Fill Delivery Details &amp; Submit
+      </button>
+    </div>
+  </aside>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast-notification" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-navy text-white px-4 py-3 rounded-xl shadow-2xl border-l-4 border-brandOrange flex items-center gap-3 text-sm font-semibold">
+      <i data-lucide="check-circle" class="w-5 h-5 text-brandOrange shrink-0"></i>
+      <span id="toast-message">Added to your quote list!</span>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT APPLICATION LOGIC -->
+  <script>
+    // Set current year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Complete Product Catalog Data matching exact specifications
+    const productsData = [
+      {
+        id: 'ms-wire',
+        name: 'MS Wire',
+        subtitle: 'Mild Steel Binding Wire',
+        category: 'wires',
+        badge: 'High Tensile & Annealed',
+        unit: 'Tons / Bundles',
+        description: 'Soft annealed mild steel binding wire engineered for effortless tying of TMT rebar cages without snapping.',
+        variants: ['16 SWG MS Wire', '18 SWG MS Wire', '20 SWG MS Wire'],
+        svgIcon: `
+          <svg viewBox="0 0 120 80" class="w-28 h-20 mx-auto" fill="none">
+            <ellipse cx="48" cy="40" rx="26" ry="28" stroke="#1E293B" stroke-width="5"/>
+            <ellipse cx="56" cy="40" rx="26" ry="28" stroke="#334155" stroke-width="5"/>
+            <ellipse cx="64" cy="40" rx="26" ry="28" stroke="#475569" stroke-width="4"/>
+            <ellipse cx="72" cy="40" rx="26" ry="28" stroke="#0F254B" stroke-width="4"/>
+            <path d="M35 16L65 14M38 64L68 66" stroke="#F26522" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        `
+      },
+      {
+        id: 'gi-wire',
+        name: 'GI Wire',
+        subtitle: 'Galvanized Iron Wire',
+        category: 'wires',
+        badge: 'Rust & Corrosion Resistant',
+        unit: 'Tons / Coils',
+        description: 'Hot-dip zinc-coated galvanized iron wire offering superior weather resistance for fencing, earthing, and coastal construction.',
+        variants: ['16 SWG GI Wire', '18 SWG GI Wire', '20 SWG GI Wire'],
+        svgIcon: `
+          <svg viewBox="0 0 120 80" class="w-28 h-20 mx-auto" fill="none">
+            <ellipse cx="48" cy="40" rx="26" ry="28" stroke="#64748B" stroke-width="5"/>
+            <ellipse cx="56" cy="40" rx="26" ry="28" stroke="#94A3B8" stroke-width="5"/>
+            <ellipse cx="64" cy="40" rx="26" ry="28" stroke="#CBD5E1" stroke-width="4"/>
+            <ellipse cx="72" cy="40" rx="26" ry="28" stroke="#475569" stroke-width="4"/>
+            <path d="M35 16L65 14M38 64L68 66" stroke="#F26522" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        `
+      },
+      {
+        id: 'nails',
+        name: 'Nails (All Sizes)',
+        subtitle: 'Heavy-Duty MS Wire Nails',
+        category: 'nails',
+        badge: 'Precision Diamond Point',
+        unit: 'Bags / KGs',
+        description: 'High-strength mild steel shuttering and carpentry nails with sharp diamond points and flat checkered heads.',
+        variants: ['1.5 x 10', '1.5 x 12', '2 x 10', '2 x 12', '2.5 x 10', '3 x 10', '4 x 8'],
+        svgIcon: `
+          <svg viewBox="0 0 120 80" class="w-28 h-20 mx-auto" fill="none">
+            <g stroke="#334155" stroke-width="3.5" stroke-linecap="round">
+              <line x1="25" y1="22" x2="72" y2="58"/>
+              <line x1="42" y1="18" x2="88" y2="54"/>
+              <line x1="60" y1="18" x2="96" y2="48"/>
+              <line x1="28" y1="54" x2="78" y2="22"/>
+              <line x1="45" y1="62" x2="94" y2="28"/>
+            </g>
+            <g stroke="#F26522" stroke-width="4" stroke-linecap="round">
+              <line x1="21" y1="26" x2="29" y2="18"/>
+              <line x1="38" y1="22" x2="46" y2="14"/>
+              <line x1="56" y1="22" x2="64" y2="14"/>
+            </g>
+          </svg>
+        `
+      },
+      {
+        id: 'fiber-mesh-80',
+        name: 'Fiber Mesh — 80 GSM',
+        subtitle: 'Alkali-Resistant Plaster Mesh',
+        category: 'fibermesh',
+        badge: '80 GSM Standard Grade',
+        unit: 'Rolls',
+        description: 'Woven fiberglass reinforcement mesh designed to prevent wall plaster cracks, joint fissures, and waterproofing stress.',
+        variants: ['80 GSM - 4 Inch', '80 GSM - 6 Inch', '80 GSM - 1 Meter'],
+        svgIcon: `
+          <svg viewBox="0 0 120 80" class="w-28 h-20 mx-auto" fill="none">
+            <rect x="26" y="14" width="32" height="46" rx="4" fill="#E2E8F0" stroke="#0F254B" stroke-width="2.5"/>
+            <ellipse cx="42" cy="14" rx="16" ry="5" fill="#CBD5E1" stroke="#0F254B" stroke-width="2"/>
+            <rect x="44" y="48" width="56" height="16" rx="8" fill="#F8FAFC" stroke="#F26522" stroke-width="2.5"/>
+            <path d="M32 24H52M32 32H52M32 40H52M38 20V44M46 20V44" stroke="#94A3B8" stroke-width="1"/>
+          </svg>
+        `
+      },
+      {
+        id: 'fiber-mesh-145',
+        name: 'Fiber Mesh — 145 GSM',
+        subtitle: 'Heavy-Duty Waterproofing Mesh',
+        category: 'fibermesh',
+        badge: '145 GSM Heavy Duty',
+        unit: 'Rolls',
+        description: 'High-density 145 GSM fiberglass mesh for terrace waterproofing, exterior facades, and heavy structural plastering.',
+        variants: ['145 GSM - 4 Inch', '145 GSM - 6 Inch', '145 GSM - 1 Meter'],
+        svgIcon: `
+          <svg viewBox="0 0 120 80" class="w-28 h-20 mx-auto" fill="none">
+            <rect x="26" y="14" width="32" height="46" rx="4" fill="#CBD5E1" stroke="#0F254B" stroke-width="2.5"/>
+            <ellipse cx="42" cy="14" rx="16" ry="5" fill="#94A3B8" stroke="#0F254B" stroke-width="2"/>
+            <rect x="44" y="48" width="56" height="16" rx="8" fill="#FFF3ED" stroke="#F26522" stroke-width="2.5"/>
+            <path d="M32 24H52M32 32H52M32 40H52M38 20V44M46 20V44" stroke="#475569" stroke-width="1.2"/>
+          </svg>
+        `
+      },
+      {
+        id: 'coir-rope',
+        name: 'Coir Rope',
+        subtitle: 'Natural Coconut Fiber Scaffolding Rope',
+        category: 'accessories',
+        badge: '10 KG Bundle Packing',
+        unit: '10 KG Bundles',
+        description: 'High-grip, durable natural coir rope tightly wound in standardized 10 KG bundles for scaffolding and shuttering support.',
+        variants: ['10 KG Bundle'],
+        svgIcon: `
+          <svg viewBox="0 0 120 80" class="w-28 h-20 mx-auto" fill="none">
+            <rect x="32" y="14" width="56" height="52" rx="12" fill="#D97706" fill-opacity="0.25" stroke="#B45309" stroke-width="3"/>
+            <line x1="32" y1="26" x2="88" y2="26" stroke="#B45309" stroke-width="2.5" stroke-dasharray="4 3"/>
+            <line x1="32" y1="36" x2="88" y2="36" stroke="#15803D" stroke-width="3"/>
+            <line x1="32" y1="46" x2="88" y2="46" stroke="#B45309" stroke-width="2.5" stroke-dasharray="4 3"/>
+            <line x1="32" y1="56" x2="88" y2="56" stroke="#B45309" stroke-width="2.5" stroke-dasharray="4 3"/>
+          </svg>
+        `
+      },
+      {
+        id: 'cover-block',
+        name: 'Cover Block',
+        subtitle: 'High-Strength Concrete Spacers',
+        category: 'accessories',
+        badge: 'With Binding Wire',
+        unit: 'Bags / Pieces',
+        description: 'Precision-molded concrete cover blocks with embedded binding wire to maintain accurate RCC clear cover in slabs, beams, and columns.',
+        variants: ['20 MM', '25 MM', '30 MM', '40 MM', '50 MM', '75 MM'],
+        svgIcon: `
+          <svg viewBox="0 0 120 80" class="w-28 h-20 mx-auto" fill="none">
+            <path d="M54 28L48 12M66 28L72 12" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+            <path d="M38 32C38 28 82 28 82 32V58C82 63 38 63 38 58V32Z" fill="#CBD5E1" stroke="#475569" stroke-width="2.5"/>
+            <ellipse cx="60" cy="32" rx="22" ry="5" fill="#E2E8F0" stroke="#475569" stroke-width="2"/>
+            <circle cx="52" cy="46" r="1.5" fill="#475569"/>
+            <circle cx="68" cy="50" r="1.5" fill="#475569"/>
+            <circle cx="58" cy="54" r="1.5" fill="#475569"/>
+          </svg>
+        `
+      }
+    ];
+
+    // State for selected quote items: [{ id, productName, variant, qty, unit }]
+    let quoteList = [];
+    let selectedVariantsState = {};
+
+    // Initialize default selected variant for each product
+    productsData.forEach(p => {
+      selectedVariantsState[p.id] = p.variants[0];
+    });
+
+    // Render Product Grid
+    function renderProducts(category = 'all') {
+      const grid = document.getElementById('product-grid');
+      const filtered = category === 'all' 
+        ? productsData 
+        : productsData.filter(item => item.category === category);
+
+      grid.innerHTML = filtered.map(product => {
+        const activeVariant = selectedVariantsState[product.id] || product.variants[0];
+        
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-md hover:shadow-xl transition flex flex-col justify-between overflow-hidden group">
+            <div>
+              <!-- Top Catalog Bar -->
+              <div class="bg-navy px-5 py-3 flex items-center justify-between border-b-2 border-brandOrange">
+                <h3 class="font-display font-extrabold text-base text-white uppercase tracking-wide">
+                  ${product.name}
+                </h3>
+                <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-brandOrange text-white">
+                  ${product.unit}
+                </span>
+              </div>
+
+              <!-- Visual Illustration Area -->
+              <div class="bg-slate-50/80 py-5 px-4 border-b border-slate-100 relative">
+                <span class="absolute top-3 left-3 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">
+                  ${product.badge}
+                </span>
+                <div class="pt-3 transform group-hover:scale-105 transition duration-300">
+                  ${product.svgIcon}
+                </div>
+              </div>
+
+              <!-- Product Details & Interactive Size Selector -->
+              <div class="p-5">
+                <div class="text-xs font-bold text-brandOrange uppercase tracking-wider">${product.subtitle}</div>
+                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                  ${product.description}
+                </p>
+
+                <!-- Size / Gauge Variant Pills -->
+                <div class="mt-4">
+                  <label class="block text-[11px] font-extrabold uppercase tracking-wider text-navy mb-2">
+                    Select Size / Gauge:
+                  </label>
+                  <div class="flex flex-wrap gap-1.5" id="variants-${product.id}">
+                    ${product.variants.map(variant => {
+                      const isSelected = variant === activeVariant;
+                      return `
+                        <button 
+                          type="button"
+                          onclick="selectVariant('${product.id}', '${variant}')"
+                          class="px-2.5 py-1.5 rounded-lg text-xs font-bold transition border ${
+                            isSelected 
+                              ? 'bg-navy text-white border-navy shadow-xs' 
+                              : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-brandOrange hover:text-brandOrange'
+                          }"
+                        >
+                          ${variant}
+                        </button>
+                      `;
+                    }).join('')}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Add to Quote Action Footer -->
+            <div class="px-5 pb-5 pt-2 flex items-center gap-2">
+              <div class="w-24 shrink-0">
+                <label for="qty-${product.id}" class="sr-only">Quantity</label>
+                <input 
+                  type="text" 
+                  id="qty-${product.id}" 
+                  value="1" 
+                  placeholder="Qty"
+                  class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-center text-sm font-bold text-navy focus:border-brandOrange outline-none"
+                  title="Enter quantity (e.g. 5 Tons, 20 Rolls, 50 Bags)"
+                />
+              </div>
+              <button 
+                type="button"
+                onclick="addToQuote('${product.id}')"
+                class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-xl bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm shadow-sm transition active:scale-[0.99]"
+              >
+                <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                Add to Quote
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Re-initialize Lucide icons for newly rendered HTML
+      lucide.createIcons();
+    }
+
+    // Select a variant pill on a product card
+    function selectVariant(productId, variant) {
+      selectedVariantsState[productId] = variant;
+      const activeTab = document.querySelector('.filter-tab.active');
+      const currentCategory = activeTab ? activeTab.getAttribute('data-category') : 'all';
+      renderProducts(currentCategory);
+    }
+
+    // Category filter tab handler
+    function filterProducts(category) {
+      document.querySelectorAll('.filter-tab').forEach(btn => {
+        if (btn.getAttribute('data-category') === category) {
+          btn.classList.add('active', 'bg-navy', 'text-white', 'shadow-md');
+          btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        } else {
+          btn.classList.remove('active', 'bg-navy', 'text-white', 'shadow-md');
+          btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        }
+      });
+      renderProducts(category);
+    }
+
+    // Add item to Quote List
+    function addToQuote(productId) {
+      const product = productsData.find(p => p.id === productId);
+      const variant = selectedVariantsState[productId] || product.variants[0];
+      const qtyInput = document.getElementById(`qty-${productId}`);
+      const qtyVal = qtyInput && qtyInput.value.trim() !== '' ? qtyInput.value.trim() : '1';
+
+      // Check if same product + variant already exists
+      const existingIndex = quoteList.findIndex(item => item.productId === productId && item.variant === variant);
+      if (existingIndex > -1) {
+        // Update quantity string or increment if numeric
+        const existingQty = quoteList[existingIndex].qty;
+        if (!isNaN(existingQty) && !isNaN(qtyVal)) {
+          quoteList[existingIndex].qty = String(Number(existingQty) + Number(qtyVal));
+        } else {
+          quoteList[existingIndex].qty = qtyVal;
+        }
+      } else {
+        quoteList.push({
+          productId,
+          productName: product.name,
+          variant,
+          qty: qtyVal,
+          unit: product.unit
+        });
+      }
+
+      updateQuoteUI();
+      showToast(`Added ${product.name} (${variant}) to quote list`);
+    }
+
+    // Remove item from Quote List
+    function removeFromQuote(index) {
+      quoteList.splice(index, 1);
+      updateQuoteUI();
+    }
+
+    // Synchronize Header Count, Drawer Items, and Quote Form Textarea
+    function updateQuoteUI() {
+      const count = quoteList.length;
+      document.getElementById('header-quote-count').textContent = count;
+      document.getElementById('banner-quote-count').textContent = `${count} item${count === 1 ? '' : 's'}`;
+      document.getElementById('drawer-total-count').textContent = count;
+
+      const drawerContainer = document.getElementById('drawer-items-container');
+      const materialsTextarea = document.getElementById('selected-materials');
+
+      if (count === 0) {
+        drawerContainer.innerHTML = `
+          <div class="text-center py-12 px-4">
+            <div class="w-14 h-14 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
+              <i data-lucide="clipboard" class="w-7 h-7"></i>
+            </div>
+            <h4 class="font-bold text-navy text-base">Your Quote List is Empty</h4>
+            <p class="text-xs text-slate-500 mt-1 max-w-xs mx-auto">
+              Browse our catalog and click "+ Add to Quote" on any wire, nail, mesh, or cover block size.
+            </p>
+          </div>
+        `;
+      } else {
+        drawerContainer.innerHTML = quoteList.map((item, idx) => `
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-3">
+            <div>
+              <div class="font-bold text-sm text-navy">${item.productName}</div>
+              <div class="text-xs font-semibold text-brandOrange mt-0.5">Spec: ${item.variant}</div>
+              <div class="text-xs text-slate-500 mt-0.5">Qty: <strong class="text-slate-700">${item.qty}</strong> (${item.unit})</div>
+            </div>
+            <button onclick="removeFromQuote(${idx})" class="p-2 rounded-lg text-slate-400 hover:text-red-600 hover:bg-red-50 transition" aria-label="Remove item">
+              <i data-lucide="trash-2" class="w-4 h-4"></i>
+            </button>
+          </div>
+        `).join('');
+
+        // Populate form textarea automatically
+        const formattedLines = quoteList.map((item, i) => 
+          `${i + 1}. ${item.productName} [${item.variant}] — Qty: ${item.qty} (${item.unit})`
+        );
+        materialsTextarea.value = formattedLines.join('\n');
+      }
+
+      lucide.createIcons();
+    }
+
+    // Drawer Toggle
+    function toggleQuoteDrawer() {
+      const drawer = document.getElementById('quote-drawer');
+      const backdrop = document.getElementById('quote-drawer-backdrop');
+      const isClosed = drawer.classList.contains('translate-x-full');
+
+      if (isClosed) {
+        drawer.classList.remove('translate-x-full');
+        backdrop.classList.remove('hidden');
+      } else {
+        drawer.classList.add('translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+    }
+
+    // Mobile Menu Toggle
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    // Toast Feedback Helper
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-message').textContent = message;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 2800);
+    }
+
+    // Proceed from Drawer to Quote Form
+    function proceedToQuoteForm() {
+      toggleQuoteDrawer();
+      document.getElementById('quote-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Send WhatsApp directly from Drawer
+    function sendWhatsAppFromDrawer() {
+      const listText = quoteList.length > 0
+        ? quoteList.map((item, i) => `${i + 1}. ${item.productName} (${item.variant}) - Qty: ${item.qty} ${item.unit}`).join('\n')
+        : 'Please share your latest wholesale rate list for construction materials.';
+
+      const message = `Hello Shreenathji Traders,\nI would like to request a bulk quote for:\n\n${listText}\n\nPlease share best pricing and availability.`;
+      const waUrl = `https://wa.me/918141212444?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, '_blank', 'noopener');
+    }
+
+    // Send WhatsApp from Form with Buyer Details
+    function sendWhatsAppInquiry() {
+      const name = document.getElementById('buyer-name').value.trim() || 'Contractor / Buyer';
+      const company = document.getElementById('company-name').value.trim();
+      const phone = document.getElementById('buyer-phone').value.trim();
+      const location = document.getElementById('delivery-location').value;
+      const materials = document.getElementById('selected-materials').value.trim() || 'General Construction Materials Inquiry';
+
+      let message = `*NEW BULK INQUIRY — SHREENATHJI TRADERS*\n`;
+      message += `----------------------------------\n`;
+      message += `*Name:* ${name}\n`;
+      if (company) message += `*Company/Site:* ${company}\n`;
+      if (phone) message += `*Phone:* ${phone}\n`;
+      message += `*Delivery Location:* ${location}\n\n`;
+      message += `*Material Requirement:*\n${materials}\n`;
+      message += `----------------------------------\n`;
+      message += `Please share your best wholesale quotation.`;
+
+      const waUrl = `https://wa.me/918141212444?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, '_blank', 'noopener');
+    }
+
+    // Handle Standard Form Submit
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('buyer-name').value.trim();
+      const location = document.getElementById('delivery-location').value;
+      const feedbackBox = document.getElementById('form-feedback');
+      const feedbackText = document.getElementById('form-feedback-text');
+
+      feedbackText.textContent = `Thank you, ${name}. Your bulk inquiry for ${location} has been logged. For instant dispatch confirmation, click "Send Inquiry via WhatsApp" or call +91 8141212444.`;
+      feedbackBox.classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    // Initial Render on Page Load
+    document.addEventListener('DOMContentLoaded', () => {
+      renderProducts('all');
+      updateQuoteUI();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
